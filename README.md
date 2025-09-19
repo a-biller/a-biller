@@ -1,8 +1,5 @@
-<img align="right" alt="GIF" src="https://github-readme-stats.vercel.app/api?username=atoepper&bg_color=23323330&repo=atoepper&rank_icon=github" width="250"/>
-
 # Hi, I'm Alex 👋
-
-<img align="right" alt="GIF" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atoepper&bg_color=23323330&layout=pie" width="250"/>
+<img align="right" alt="GIF" src="https://github-readme-stats.vercel.app/api?username=atoepper&bg_color=23323330&repo=atoepper&rank_icon=github" width="250"/>
 
 💻 Software development student  
 🎵 Professional musician turned coder  
@@ -12,6 +9,7 @@
 ---
 
 ## 🔧 Tech Stack
+<img align="right" alt="GIF" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atoepper&bg_color=23323330&layout=pie" width="250"/>
 
 ### Languages
 <p>
@@ -29,6 +27,8 @@
   <img src="https://img.shields.io/badge/Fastify-000000?logo=fastify&logoColor=white" alt="Fastify" />
   <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white" alt="Nginx" />
+</p>
+<p>
   <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Bash%2FUnix-4EAA25?logo=gnubash&logoColor=white" alt="Bash/Unix" />
   <img src="https://img.shields.io/badge/Qt-41CD52?logo=qt&logoColor=white" alt="Qt" />
