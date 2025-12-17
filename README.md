@@ -1,11 +1,14 @@
 # Hi, I'm Alex 👋
 
-💻 Software development student  
-🎵 Professional musician turned coder  
-🌱 Currently learning full-stack development (Node.js, TypeScript, Docker)  
-🚀 Experience with embedded systems: Arduino, I²C, CAN bus 
+💻 Software developer | 🎵 Professional musician turned coder | 🔍 Focus on low-level
+
+🌱 Currently studying Compiler design | 🚀 Experience with embedded systems: Arduino, I²C, CAN bus 
 
 ---
+I started my professional journey as a classical musician, where discipline, long-term practice, and attention to detail were essential parts of daily work. After several years in that field, I developed a growing interest in technology and problem-solving, which eventually led me to pursue a new challenge alongside my artistic background — software engineering.
+This curiosity turned into a full career transition when I joined 42 Wolfsburg, part of the international 42 Network. 42 is a tuition-free, project-based programming school with no traditional teachers or lectures. Learning is driven by real-world projects, peer-to-peer evaluations, and self-directed research, with a strong focus on low-level programming, algorithms, and systems thinking.
+Over two years of intensive study, I completed the Core Curriculum, working on topics such as C programming, Unix systems, networking, algorithms, and team-based software development. I’m currently continuing in the Advanced Core, specializing in Assembly language, compiler design, and embedded systems, with a particular interest in low-level and performance-critical software.
+I bring a background that combines artistic discipline and technical rigor, strong self-learning skills, and experience working under pressure — whether on stage or in complex codebases.
 
 ## 🔧 Tech Stack
 
@@ -17,6 +20,7 @@
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Assembly-ASM-blue?logo=assemblyscript" alt="ASM" />
 </p>
 
 ### Tools & Frameworks
