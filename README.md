@@ -1,5 +1,4 @@
 # Hi, I'm Alex 👋
-<img align="right" alt="GIF" src="https://github-readme-stats.vercel.app/api?username=atoepper&bg_color=23323330&repo=atoepper&rank_icon=github" width="250"/>
 
 💻 Software development student  
 🎵 Professional musician turned coder  
@@ -9,7 +8,6 @@
 ---
 
 ## 🔧 Tech Stack
-<img align="right" alt="GIF" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atoepper&bg_color=23323330&layout=pie" width="250"/>
 
 ### Languages
 <p>
